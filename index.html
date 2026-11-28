@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PARALLAX — архив невозможных миров">
+    <title>PARALLAX — Архив невозможных миров</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <canvas id="stars"></canvas>
+
+    <!-- НАВИГАЦИЯ -->
+    <header class="navbar">
+        <a href="#home" class="logo">PARALLAX<span>.</span></a>
+
+        <nav class="nav-links">
+            <a href="#home">Главная</a>
+            <a href="#worlds">Миры</a>
+            <a href="#transmission">Сигнал</a>
+            <a href="#about">О проекте</a>
+        </nav>
+
+        <button id="themeToggle" class="theme-toggle" aria-label="Сменить тему">
+            ☼
+        </button>
+    </header>
+
+
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">АРХИВ НЕИЗВЕСТНОГО · № 001</p>
+
+                <h1>
+                    Миры, которых<br>
+                    <span>не должно быть.</span>
+                </h1>
+
+                <p class="hero-description">
+                    За пределами привычной реальности существуют
+                    измерения, которые невозможно объяснить.
+                    Мы нашли их. Теперь твоя очередь исследовать.
+                </p>
+
+                <a href="#worlds" class="main-button">
+                    Исследовать архив <span>↗</span>
+                </a>
+
+                <div class="hero-info">
+                    <span>СИСТЕМА АКТИВНА</span>
+                    <span>КООРДИНАТЫ НЕИЗВЕСТНЫ</span>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="planet"></div>
+                <div class="planet-ring"></div>
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="orbit-dot"></div>
+            </div>
+
+            <div class="scroll-indicator">
+                <span></span>
+                ПРОКРУТИ ВНИЗ
+            </div>
+        </section>
+
+
+        <!-- АРХИВ МИРОВ -->
+        <section class="worlds-section" id="worlds">
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">БАЗА ДАННЫХ / 001–006</p>
+                    <h2>Архив <span>миров</span></h2>
+                </div>
+
+                <p class="section-description">
+                    Каждая точка — отдельная реальность.
+                    Выбери направление и загляни за её пределы.
+                </p>
+            </div>
+
+            <div class="world-controls">
+
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Найти измерение..."
+                    >
+                </div>
+
+                <button id="randomWorld" class="random-button">
+                    Случайный мир ↗
+                </button>
+
+            </div>
+
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">
+                    Все миры
+                </button>
+
+                <button class="filter-btn" data-filter="space">
+                    Космос
+                </button>
+
+                <button class="filter-btn" data-filter="nature">
+                    Природа
+                </button>
+
+                <button class="filter-btn" data-filter="mystery">
+                    Аномалии
+                </button>
+            </div>
+
+            <div class="world-grid" id="worldGrid">
+                <!-- Карточки миров добавляются через JavaScript -->
+            </div>
+
+        </section>
+
+
+        <!-- СИГНАЛ ИЗ ДРУГОГО ИЗМЕРЕНИЯ -->
+        <section class="transmission-section" id="transmission">
+
+            <div class="transmission-card">
+
+                <div class="transmission-top">
+                    <span class="signal-dot"></span>
+                    ВХОДЯЩАЯ ПЕРЕДАЧА
+                    <span class="transmission-number">SIGNAL_001</span>
+                </div>
+
+                <p class="eyebrow">НЕИЗВЕСТНЫЙ ИСТОЧНИК</p>
+
+                <h2>Ты действительно<br>один во Вселенной?</h2>
+
+                <p id="transmissionText" class="transmission-text">
+                    «Если ты читаешь это сообщение, значит,
+                    граница между нашими мирами уже исчезла».
+                </p>
+
+                <button id="newTransmission" class="main-button">
+                    Получить новый сигнал ↗
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- О ПРОЕКТЕ -->
+        <section class="about-section" id="about">
+
+            <div class="about-content">
+                <p class="eyebrow">ОБ АРХИВЕ</p>
+
+                <h2>
+                    Реальность — это<br>
+                    только <span>начало.</span>
+                </h2>
+
+                <p>
+                    PARALLAX — это цифровой архив миров,
+                    существование которых невозможно доказать.
+                    Здесь собраны необычные измерения,
+                    загадочные пространства и неизвестные формы реальности.
+                </p>
+
+                <div class="about-stats">
+                    <div>
+                        <strong>∞</strong>
+                        <span>Возможностей</span>
+                    </div>
+
+                    <div>
+                        <strong>006</strong>
+                        <span>Найденных миров</span>
+                    </div>
+
+                    <div>
+                        <strong>001</strong>
+                        <span>Твоя миссия</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-symbol">
+                <div class="symbol-circle">
+                    <span>✳</span>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- СООБЩЕНИЕ -->
+        <section class="message-section">
+
+            <p class="eyebrow">СВЯЗЬ С АРХИВОМ</p>
+
+            <h2>Нашёл что-то <span>необычное?</span></h2>
+
+            <p>
+                Оставь сообщение. Возможно, именно ты обнаружил
+                новое измерение.
+            </p>
+
+            <form id="messageForm" class="message-form">
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="Твоё сообщение..."
+                    required
+                >
+
+                <button type="submit">Отправить ↗</button>
+            </form>
+
+            <p id="messageStatus" class="message-status"></p>
+
+        </section>
+
+    </main>
+
+
+    <!-- ОКНО С ИНФОРМАЦИЕЙ О МИРЕ -->
+    <div class="modal" id="worldModal">
+
+        <div class="modal-content">
+
+            <button id="closeModal" class="close-modal" aria-label="Закрыть">
+                ×
+            </button>
+
+            <div id="modalContent">
+                <!-- Информация о выбранном мире -->
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ПОДВАЛ -->
+    <footer class="footer">
+
+        <a href="#home" class="logo">PARALLAX<span>.</span></a>
+
+        <p>АРХИВ НЕВОЗМОЖНЫХ МИРОВ</p>
+
+        <span>© 2026 · ВСЕ РЕАЛЬНОСТИ СОВПАДЕНИЯ СЛУЧАЙНЫ</span>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
